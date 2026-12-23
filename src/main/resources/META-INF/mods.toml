@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[40,)"
+license="MIT"
+
+[[mods]]
+modId="rededimensional"
+version="1.0.0"
+displayName="Rede Dimensional"
+authors="Reydson"
+description='''Armazenamento sem limite e reposicao automatica.'''
+
+[[dependencies.rededimensional]]
+    modId="forge"
+    mandatory=true
+    versionRange="[40,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.rededimensional]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.18.2]"
+    ordering="NONE"
+    side="BOTH"

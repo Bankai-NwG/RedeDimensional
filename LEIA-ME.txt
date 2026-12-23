@@ -1,0 +1,22 @@
+REDE DIMENSIONAL - Forge 1.18.2
+(codigo ainda nao compilado nem testado no jogo)
+
+COMPILAR PELO GITHUB (sem instalar nada)
+1. Crie uma conta em github.com e um repositorio novo.
+2. Extraia este zip e envie TODO o conteudo da pasta RedeDimensional para o repositorio.
+   Confira se a pasta ".github" foi junto (ela pode ficar oculta no Windows).
+   Se nao foi: Add file > Create new file, nome .github/workflows/build.yml, e cole o conteudo.
+3. Abra a aba Actions e espere o "Compilar mod" terminar.
+4. Clique na execucao, baixe o artefato "mod" e extraia o .jar.
+5. Coloque o .jar na pasta mods (Forge 1.18.2). Em servidor, o mod vai no servidor e nos clientes.
+Se der erro na aba Actions, copie a mensagem e mande no chat.
+
+USAR
+- Comando /bd ou item Terminal Dimensional (4 perolas do ender em cruz + bau no meio).
+- Shift+clique no seu inventario: guarda.
+- Clique com o item no cursor na area de cima: guarda (botao direito guarda 1).
+- Clique num item guardado: pega um stack (direito pega 1, shift manda para o inventario).
+- Funil: guarda o inventario inteiro, menos a barra rapida.
+- Corante verde: liga/desliga a reposicao automatica.
+
+Cada jogador tem a sua rede. Teste antes num mundo novo e faca backup antes de usar no mundo principal.

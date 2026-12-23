@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" E ", "ECE", " E "],
+  "key": {
+    "E": { "item": "minecraft:ender_pearl" },
+    "C": { "item": "minecraft:chest" }
+  },
+  "result": { "item": "rededimensional:terminal" }
+}
